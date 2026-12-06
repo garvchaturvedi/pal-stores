@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pal Stores | General Store in Kalkaji, New Delhi</title>
+    <!-- Google Font for headings -->
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:wght@600;700&display=swap">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body id="top">
+
+    <!-- NAVBAR (same on every page) -->
+    <header id="navbar">
+        <div class="navbar-inner">
+            <a class="brand" href="index.html">Pal Stores</a>
+            <div class="navbar-buttons">
+                <button type="button" id="theme-button" class="nav-button">Dark mode</button>
+                <button type="button" id="menu-button" class="nav-button">Menu</button>
+            </div>
+            <nav id="nav-links">
+                <ul>
+                    <li><a href="index.html" class="current">Home</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="products.html">Products</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+
+        <!-- HERO -->
+        <section class="hero">
+            <div class="container hero-grid">
+                <div>
+                    <span class="hero-label">Krishna Market, Kalkaji</span>
+                    <h1>Your everyday needs, <span class="highlight">all in one shop</span></h1>
+                    <p>Groceries, household items and stationery at Krishna Market, Kalkaji.</p>
+                    <a class="button" href="products.html">See Products</a>
+                    <a class="button button-outline" href="https://maps.google.com/maps?udm&amp;fvr=1&amp;pvq=CgsvZy8xdGtyazU2bCIQCgpwYWwgc3RvcmVzEAIYA4kBK0tTiuan6a0&amp;lqi=CgpwYWwgc3RvcmVzSNKp4pvmgICACFocEAAQARgAGAEiCnBhbCBzdG9yZXMqBggCEAAQAZIBDWdlbmVyYWxfc3RvcmU&amp;vet=10CAAQoqAOahcKEwjoyNLZubeYAxUAAAAAHQAAAAAQBQ..i&amp;cs=1&amp;um=1&amp;ie=UTF-8&amp;fb=1&amp;gl=in&amp;sa=X&amp;ftid=0x390ce1645eaaaaab:0xade9a7e68a534b2b">Get Directions</a>
+                </div>
+                <img class="hero-image" src="images/shop-front.webp" alt="Front of the Pal Stores shop in Krishna Market, Kalkaji">
+            </div>
+        </section>
+
+        <!-- INFO STRIP -->
+        <div class="info-strip">
+            <div class="container">
+                <p>Open all 7 days</p>
+                <p>7:00 AM to 9:30 PM</p>
+                <p>Krishna Market, Kalkaji</p>
+            </div>
+        </div>
+
+        <!-- WHAT WE SELL -->
+        <section>
+            <div class="container">
+                <h2 class="section-title">What we sell</h2>
+                <p>Daily-use products for every home, under one roof.</p>
+                <div class="card-grid">
+                    <div class="card">
+                        <span class="icon-circle">&#128722;</span>
+                        <h3>Groceries</h3>
+                        <p>Daily groceries for your kitchen.</p>
+                        <a class="text-link" href="products.html">See products</a>
+                    </div>
+                    <div class="card">
+                        <span class="icon-circle">&#129532;</span>
+                        <h3>Household Items</h3>
+                        <p>Everyday items for your home.</p>
+                        <a class="text-link" href="products.html">See products</a>
+                    </div>
+                    <div class="card">
+                        <span class="icon-circle">&#9999;&#65039;</span>
+                        <h3>Stationery</h3>
+                        <p>Stationery for school and office.</p>
+                        <a class="text-link" href="products.html">See products</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- WHY PEOPLE COME BACK -->
+        <section>
+            <div class="container">
+                <h2 class="section-title">Why people come back</h2>
+                <div class="card-grid">
+                    <div class="card">
+                        <span class="icon-circle">&#127978;</span>
+                        <h3>Everything in one place</h3>
+                        <p>Groceries, household items and stationery under one roof.</p>
+                    </div>
+                    <div class="card">
+                        <span class="icon-circle">&#128347;</span>
+                        <h3>Open every day</h3>
+                        <p>7:00 AM to 9:30 PM, all 7 days of the week.</p>
+                    </div>
+                    <div class="card">
+                        <span class="icon-circle">&#129309;</span>
+                        <h3>Regular customers</h3>
+                        <p>Most of our customers come back again and again.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- IMAGE SLIDER (JavaScript adds the dots; to add a photo, copy a slide block) -->
+        <section>
+            <div class="container">
+                <h2 class="section-title">Around the shop</h2>
+                <div class="slider" id="slider">
+                    <div class="slide active">
+                        <img src="images/shop-front.webp" alt="Pal Stores shop front in Krishna Market">
+                        <p class="slide-caption">Pal Stores, Krishna Market</p>
+                    </div>
+                    <button type="button" id="prev-button" class="slider-button prev-button">Prev</button>
+                    <button type="button" id="next-button" class="slider-button next-button">Next</button>
+                    <div id="dots-box"></div>
+                </div>
+            </div>
+        </section>
+
+        <!-- OPENING HOURS -->
+        <section>
+            <div class="container">
+                <h2 class="section-title">Opening hours</h2>
+                <table>
+                    <thead>
+                        <tr>
+                            <th rowspan="2">Day</th>
+                            <th colspan="2">Time</th>
+                        </tr>
+                        <tr>
+                            <th>Opens</th>
+                            <th>Closes</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr><td>Monday</td><td>7:00 AM</td><td>9:30 PM</td></tr>
+                        <tr><td>Tuesday</td><td>7:00 AM</td><td>9:30 PM</td></tr>
+                        <tr><td>Wednesday</td><td>7:00 AM</td><td>9:30 PM</td></tr>
+                        <tr><td>Thursday</td><td>7:00 AM</td><td>9:30 PM</td></tr>
+                        <tr><td>Friday</td><td>7:00 AM</td><td>9:30 PM</td></tr>
+                        <tr><td>Saturday</td><td>7:00 AM</td><td>9:30 PM</td></tr>
+                        <tr><td>Sunday</td><td>7:00 AM</td><td>9:30 PM</td></tr>
+                    </tbody>
+                    <tfoot>
+                        <tr>
+                            <td colspan="3">Open all 7 days of the week.</td>
+                        </tr>
+                    </tfoot>
+                </table>
+            </div>
+        </section>
+
+        <!-- VISIT US -->
+        <section>
+            <div class="container">
+                <h2 class="section-title">Visit us</h2>
+                <p>Shop No. 16, Krishna Market,<br>Kalkaji Extension, Kalkaji,<br>New Delhi, Delhi 110019</p>
+                <a class="button button-dark" href="https://maps.google.com/maps?udm&amp;fvr=1&amp;pvq=CgsvZy8xdGtyazU2bCIQCgpwYWwgc3RvcmVzEAIYA4kBK0tTiuan6a0&amp;lqi=CgpwYWwgc3RvcmVzSNKp4pvmgICACFocEAAQARgAGAEiCnBhbCBzdG9yZXMqBggCEAAQAZIBDWdlbmVyYWxfc3RvcmU&amp;vet=10CAAQoqAOahcKEwjoyNLZubeYAxUAAAAAHQAAAAAQBQ..i&amp;cs=1&amp;um=1&amp;ie=UTF-8&amp;fb=1&amp;gl=in&amp;sa=X&amp;ftid=0x390ce1645eaaaaab:0xade9a7e68a534b2b">Get Directions</a>
+            </div>
+        </section>
+
+        <!-- REPEATED CALL TO ACTION -->
+        <div class="cta-band">
+            <h2>Looking for something?</h2>
+            <p>Visit us at Krishna Market. We are open every day.</p>
+            <a class="button button-dark" href="contact.html">Find the Shop</a>
+        </div>
+
+    </main>
+
+    <!-- FOOTER (same on every page) -->
+    <footer>
+        <div class="container footer-grid">
+            <div>
+                <h2>Pal Stores</h2>
+                <p>General store for daily groceries, household items and stationery.</p>
+            </div>
+            <div>
+                <h2>Find us</h2>
+                <p>Shop No. 16, Krishna Market,<br>Kalkaji Extension, Kalkaji,<br>New Delhi, Delhi 110019</p>
+            </div>
+            <div>
+                <h2>Open every day</h2>
+                <p>7:00 AM to 9:30 PM</p>
+                <p>Phone: 9910363739</p>
+            </div>
+            <div>
+                <h2>Pages</h2>
+                <ul class="plain-list">
+                    <li><a class="footer-link" href="index.html">Home</a></li>
+                    <li><a class="footer-link" href="about.html">About</a></li>
+                    <li><a class="footer-link" href="products.html">Products</a></li>
+                    <li><a class="footer-link" href="contact.html">Contact</a></li>
+                </ul>
+            </div>
+        </div>
+        <p class="copyright">Pal Stores, Kalkaji, New Delhi</p>
+    </footer>
+
+    <!-- Back to top link (JavaScript shows it after the first scroll) -->
+    <a href="#top" id="top-link" class="top-link">Top</a>
+
+    <script src="script.js"></script>
+</body>
+</html>
