@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Products | Pal Stores</title>
+    <!-- Google Font for headings -->
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:wght@600;700&display=swap">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body id="top">
+
+    <!-- NAVBAR (same on every page) -->
+    <header id="navbar">
+        <div class="navbar-inner">
+            <a class="brand" href="index.html">Pal Stores</a>
+            <div class="navbar-buttons">
+                <button type="button" id="theme-button" class="nav-button">Dark mode</button>
+                <button type="button" id="menu-button" class="nav-button">Menu</button>
+            </div>
+            <nav id="nav-links">
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="products.html" class="current">Products</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+
+        <section class="page-title">
+            <div class="container">
+                <h1>Our Products</h1>
+                <p>Daily-use products for every home.</p>
+            </div>
+        </section>
+
+        <section>
+            <div class="container">
+
+                <!-- Filter buttons: the id of each button is the category name -->
+                <div id="filter-buttons" class="filter-buttons">
+                    <button type="button" id="all" class="filter-button active">All</button>
+                    <button type="button" id="groceries" class="filter-button">Groceries</button>
+                    <button type="button" id="household" class="filter-button">Household</button>
+                    <button type="button" id="stationery" class="filter-button">Stationery</button>
+                </div>
+
+                <!-- Search -->
+                <label for="search-box">Search products</label>
+                <div class="search-row">
+                    <input type="text" id="search-box" name="search" maxlength="40">
+                    <button type="button" id="search-button" class="button button-dark">Search</button>
+                </div>
+
+                <p id="category-info" class="info-line">Showing every category at Pal Stores.</p>
+                <p id="result-count" class="info-line"></p>
+                <p id="no-result" class="hidden">No product found. Please ask at the shop.</p>
+
+                <!-- Each card has two classes: "product-card" and its category -->
+                <div id="products-box" class="card-grid">
+                    <div class="card product-card groceries">
+                        <span class="icon-circle">&#128722;</span>
+                        <h2>Groceries</h2>
+                        <ul>
+                            <li>Aashirvaad (atta)</li>
+                            <li>Fortune (cooking oil)</li>
+                            <li>Tata Salt</li>
+                        </ul>
+                    </div>
+                    <div class="card product-card household">
+                        <span class="icon-circle">&#129532;</span>
+                        <h2>Household Items</h2>
+                        <ul>
+                            <li>Surf Excel (detergent)</li>
+                            <li>Vim (dishwash)</li>
+                            <li>Harpic (toilet cleaner)</li>
+                        </ul>
+                    </div>
+                    <div class="card product-card stationery">
+                        <span class="icon-circle">&#9999;&#65039;</span>
+                        <h2>Stationery</h2>
+                        <ul>
+                            <li>Classmate (notebooks)</li>
+                            <li>Reynolds (pens)</li>
+                            <li>Camlin (colours and geometry boxes)</li>
+                        </ul>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <div class="cta-band">
+            <h2>Cannot find an item?</h2>
+            <p>Ask us at the shop. We are open every day, 7:00 AM to 9:30 PM.</p>
+            <a class="button button-dark" href="contact.html">Find the Shop</a>
+        </div>
+
+    </main>
+
+    <!-- FOOTER (same on every page) -->
+    <footer>
+        <div class="container footer-grid">
+            <div>
+                <h2>Pal Stores</h2>
+                <p>General store for daily groceries, household items and stationery.</p>
+            </div>
+            <div>
+                <h2>Find us</h2>
+                <p>Shop No. 16, Krishna Market,<br>Kalkaji Extension, Kalkaji,<br>New Delhi, Delhi 110019</p>
+            </div>
+            <div>
+                <h2>Open every day</h2>
+                <p>7:00 AM to 9:30 PM</p>
+                <p>Phone: 9910363739</p>
+            </div>
+            <div>
+                <h2>Pages</h2>
+                <ul class="plain-list">
+                    <li><a class="footer-link" href="index.html">Home</a></li>
+                    <li><a class="footer-link" href="about.html">About</a></li>
+                    <li><a class="footer-link" href="products.html">Products</a></li>
+                    <li><a class="footer-link" href="contact.html">Contact</a></li>
+                </ul>
+            </div>
+        </div>
+        <p class="copyright">Pal Stores, Kalkaji, New Delhi</p>
+    </footer>
+
+    <!-- Back to top link (JavaScript shows it after the first scroll) -->
+    <a href="#top" id="top-link" class="top-link">Top</a>
+
+    <script src="script.js"></script>
+</body>
+</html>
